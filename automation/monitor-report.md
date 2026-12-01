@@ -1,11 +1,11 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-11-30T08:07:59Z**
+Run time: **2026-12-01T01:53:16Z**
 
 ## Source check cadence
 
-- Checked this run: 9
-- Skipped until configured interval: 2
+- Checked this run: 11
+- Skipped until configured interval: 0
 
 ## New potentially relevant items
 
