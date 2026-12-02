@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-01T01:53:16Z**
+Run time: **2026-12-02T02:11:19Z**
 
 ## Source check cadence
 
@@ -9,7 +9,45 @@ Run time: **2026-12-01T01:53:16Z**
 
 ## New potentially relevant items
 
-None detected.
+### Past rates: 2026
+
+- Source: **VA Disability Compensation Rates**
+- Type: `va_benefits`
+- URL: https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026
+- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
+- Category hints: VA / Veteran Benefits
+
+**Human review required. Detection does not mean this item should be published.**
+
+### Past rates: 2026
+
+- Source: **VA Disability Compensation Rates**
+- Type: `va_benefits`
+- URL: https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/past-rates-2026
+- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
+- Category hints: VA / Veteran Benefits
+
+**Human review required. Detection does not mean this item should be published.**
+
+### Past rates: 2026
+
+- Source: **VA Disability Compensation Rates**
+- Type: `va_benefits`
+- URL: https://www.va.gov/disability/compensation-rates/special-benefit-allowances-rates/past-rates-2026
+- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
+- Category hints: VA / Veteran Benefits
+
+**Human review required. Detection does not mean this item should be published.**
+
+### Past rates: 2026
+
+- Source: **VA Disability Compensation Rates**
+- Type: `va_benefits`
+- URL: https://www.va.gov/disability/compensation-rates/birth-defect-rates/past-rates-2026
+- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
+- Category hints: VA / Veteran Benefits
+
+**Human review required. Detection does not mean this item should be published.**
 
 ## Source-check errors
 
