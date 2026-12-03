@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-02T02:11:19Z**
+Run time: **2026-12-03T07:04:23Z**
 
 ## Source check cadence
 
@@ -9,45 +9,13 @@ Run time: **2026-12-02T02:11:19Z**
 
 ## New potentially relevant items
 
-### Past rates: 2026
+None detected.
 
-- Source: **VA Disability Compensation Rates**
-- Type: `va_benefits`
-- URL: https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026
-- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
-- Category hints: VA / Veteran Benefits
+## Official sources changed in place
 
-**Human review required. Detection does not mean this item should be published.**
+- **VA Disability Compensation Rates** — https://www.va.gov/disability/compensation-rates/
 
-### Past rates: 2026
-
-- Source: **VA Disability Compensation Rates**
-- Type: `va_benefits`
-- URL: https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/past-rates-2026
-- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
-- Category hints: VA / Veteran Benefits
-
-**Human review required. Detection does not mean this item should be published.**
-
-### Past rates: 2026
-
-- Source: **VA Disability Compensation Rates**
-- Type: `va_benefits`
-- URL: https://www.va.gov/disability/compensation-rates/special-benefit-allowances-rates/past-rates-2026
-- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
-- Category hints: VA / Veteran Benefits
-
-**Human review required. Detection does not mean this item should be published.**
-
-### Past rates: 2026
-
-- Source: **VA Disability Compensation Rates**
-- Type: `va_benefits`
-- URL: https://www.va.gov/disability/compensation-rates/birth-defect-rates/past-rates-2026
-- Reserve signals: DISABILITY COMPENSATION, COMPENSATION RATE, DEPENDENT, SPECIAL MONTHLY COMPENSATION
-- Category hints: VA / Veteran Benefits
-
-**Human review required. Detection does not mean this item should be published.**
+These pages changed without exposing a clean new linked item. Review the official source before drafting Intel.
 
 ## Source-check errors
 
