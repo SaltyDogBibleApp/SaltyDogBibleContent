@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-03T07:04:23Z**
+Run time: **2026-12-04T07:51:16Z**
 
 ## Source check cadence
 
@@ -10,12 +10,6 @@ Run time: **2026-12-03T07:04:23Z**
 ## New potentially relevant items
 
 None detected.
-
-## Official sources changed in place
-
-- **VA Disability Compensation Rates** — https://www.va.gov/disability/compensation-rates/
-
-These pages changed without exposing a clean new linked item. Review the official source before drafting Intel.
 
 ## Source-check errors
 
