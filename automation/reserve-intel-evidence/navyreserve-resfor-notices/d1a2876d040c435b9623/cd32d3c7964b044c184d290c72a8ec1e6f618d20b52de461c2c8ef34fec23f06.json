@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "reserve_guidance",
+  "sourceURL": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE 5050 - 2026 HOLIDAY PARTY revised (Final).pdf",
+  "finalURL": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE%205050%20-%202026%20HOLIDAY%20PARTY%20revised%20(Final).pdf",
+  "title": "CNRFCNOTE 5050 - 2026 HOLIDAY PARTY revised (Final)",
+  "fingerprint": "cd32d3c7964b044c184d290c72a8ec1e6f618d20b52de461c2c8ef34fec23f06",
+  "capturedAt": "2026-12-12T05:48:53Z",
+  "extractionStatus": "ok",
+  "extractionMethod": "pypdf",
+  "pageCount": 2,
+  "pagesWithText": 2,
+  "characterCount": 2116,
+  "lineCount": 52,
+  "textSHA256": "b7625f48779bb83cd738c10bb34239e204f474ec46fa999596cc2c2f05117afd",
+  "truncated": false,
+  "pageLineRanges": [
+    {
+      "page": 1,
+      "startLine": 1,
+      "endLine": 32
+    },
+    {
+      "page": 2,
+      "startLine": 33,
+      "endLine": 52
+    }
+  ],
+  "warnings": [],
+  "normalizedText": "DEPARTMENT OF THE NAVY\nCOMMANDER NAVY RESERVE FORCES COMMAND\n1915 FORRESTAL DRIVE\nNORFOLK VA 23551-4615\nCanc: Dec 2026\nCOMNAVRESFORCOMNOTE 5050\nN01\n28 Oct 2026\nCOMNAVRESFORCOM NOTICE 5050\nFrom: Commander, Navy Reserve Forces Command\nSubj: 2026 HOLIDAY PARTY\nEncl: (1) Schedule of Events\n1. Purpose. To provide information and assign responsibilities for the Commander, Navy\nReserve Forces Command (COMNAVRESFORCOM), Commander, Navy Reserve Force\n(COMNAVRESFOR), and Commander, Naval Air Forces Command (COMNAVAIRESFOR)\nholiday party to be held Friday, 11 December 2026. The event will be held from 1800 to 2400 at\nthe Westin Hotel at 4535 Commerce St, Virginia Beach, VA 23462.\n2. Scope and Applicability. This notice applies to all COMNAVRESFORCOM,\nCOMNAVRESFOR, and COMNAVAIRESFOR personnel and guests.\n3. Responsibilities\na. Points of Contact: PSC Vanessa Wells and YN1 Naomi Chaney\nb. Official Party: RADM Luke Frost; Mr. Randy Johnson; Mr. Garett Edmonds; CAPT\nJoseph Droll; CMDCM Robert Lyons\nc. Masters of Ceremony: LCDR Jeremy Thomas and Chief Joseph Jedding\nd. Coordinators: PSC Wells; YN1 Chaney; YN1 Lavonne Parsons; LS1 Marketa Roundtree;\nYN2 Lidia Wolf\ne. Public Affairs Officer: COMNAVRESFORCOM Public Affairs Office\nf. Invocation: Chaplain\n4. Records Management. Records created as a result of this notice regardless of media and\nformat, will be managed per Secretary of the Navy Manual 5210.1 of September 2019.\nJ. M. DROLL\nChief of Staff\nCOMNAVRESFORCOMNOTE 5050\n28 Oct 2026\nEnclosure (1)\nSCHEDULE OF EVENTS\nDate Time Event\n11 December 2026 1800 Check-in/Standing Cocktail Hour/Photos\n1830 Welcome by the Master of Ceremonies\n1835 Address from COMNAVAIRFORES, LCDR Jon Denn\n1840 Address from COMNAVRESFORCOM, Mr. Randy Johnson\n1845 Address from COMNAVRESFORCOM, RADM Frost\n1855 Invocation\n1900 Dinner & Music\n1945 Sailors of the Year & MAP Announcements w/ Official Photos\n2000 First Raffle Drawing\n2030 Best Dancer Award & Best Dressed Award\n2100 Second Raffle Drawing\n2130 New MWR Cabinet Announcement & Third Raffle Drawing\n2200 Grand Prize Drawings\n2230 Closing Remarks\n2300 End of Holiday Party"
+}

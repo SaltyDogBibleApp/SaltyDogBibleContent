@@ -1,10 +1,10 @@
 {
   "initializedAt": "2026-09-14T16:24:31Z",
-  "lastRunAt": "2026-12-11T09:10:42Z",
+  "lastRunAt": "2026-12-12T05:48:53Z",
   "schemaVersion": 1,
   "sources": {
     "bls-cpi": {
-      "fingerprint": "5d8c1b5257b06543340ca2ad2ed13b63fd386d8c5cc636a063d58f811754e0ba",
+      "fingerprint": "bbe4c03c8fa768a656025e08b03d49de431a9131e3f668744f54eb297e47eeef",
       "itemCount": 156,
       "itemIDs": [
         "economic_release-05fa1da931d408dc31ea",
@@ -164,8 +164,8 @@
         "economic_release-fa52bfe73d7a06ceef05",
         "economic_release-fd6f71ca42d8c31add16"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "BLS Consumer Price Index",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     },
@@ -266,8 +266,8 @@
         "pay_tables-ec1641ecbe0d85fe9198",
         "pay_tables-eec66a027cfaac28d71a"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "DFAS Military Pay Tables",
       "url": "https://www.dfas.mil/militarymembers/payentitlements/Pay-Tables/"
     },
@@ -315,8 +315,8 @@
         "dod_compensation-efc91960ce9a8f182f46",
         "dod_compensation-fa09eb700e492447f41f"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "DoD Military Compensation",
       "url": "https://militarypay.defense.gov/"
     },
@@ -324,14 +324,14 @@
       "fingerprint": "6519fb84b21bbde4505803a664add116ded72f1243e1580f7f784d997bf159da",
       "itemCount": 0,
       "itemIDs": [],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
       "lastError": null,
       "name": "GovInfo Congressional Bills",
       "url": "https://www.govinfo.gov/app/collection/BILLS"
     },
     "mynavyhr-navadmin": {
-      "fingerprint": "2d5633c2f2446a8647f9e7b5be40eb53d29bda736457b1f9c633b9019d834a97",
-      "itemCount": 277,
+      "fingerprint": "21cda6f565ee601473c640b276959a991db81714b10109544c5cc4e272bb3460",
+      "itemCount": 289,
       "itemIDs": [
         "NAVADMIN-002/26",
         "NAVADMIN-003/26",
@@ -609,10 +609,22 @@
         "NAVADMIN-276/26",
         "NAVADMIN-277/26",
         "NAVADMIN-278/26",
-        "NAVADMIN-279/26"
+        "NAVADMIN-279/26",
+        "NAVADMIN-280/26",
+        "NAVADMIN-281/26",
+        "NAVADMIN-282/26",
+        "NAVADMIN-283/26",
+        "NAVADMIN-284/26",
+        "NAVADMIN-285/26",
+        "NAVADMIN-286/26",
+        "NAVADMIN-287/26",
+        "NAVADMIN-288/26",
+        "NAVADMIN-289/26",
+        "NAVADMIN-290/26",
+        "NAVADMIN-291/26"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "MyNavyHR NAVADMIN",
       "url": "https://www.mynavyhr.navy.mil/References/Messages/NAVADMIN-2026/"
     },
@@ -786,8 +798,8 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "MyNavyHR Reserve Officer Boards",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/Reserve-Officer/"
     },
@@ -965,8 +977,8 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "MyNavyHR Reserve Officer Continuation and Retention",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Reserve-Personnel-Mgmt/Officers/Continuation-Retention/"
     },
@@ -1126,13 +1138,13 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "name": "MyNavyHR Serving on a Reserve Board",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/General-Board-Info/Serving-Reserve-Board/"
     },
     "navyreserve-resfor-notices": {
-      "fingerprint": "e1c9d1a3b6b182c2342f996d12b8a1a4329cc4d678a8c4e709bafa88e65f667d",
+      "fingerprint": "8d45f1c688705ac85e8f042d0058148f872a7f9148c3e570f1e087db90f4b2d9",
       "itemCount": 16,
       "itemIDs": [
         "reserve_guidance-12225f1285922a7b3982",
@@ -1145,15 +1157,15 @@
         "reserve_guidance-5ecf75092ae0ad84d71c",
         "reserve_guidance-797513d3db07fe524d83",
         "reserve_guidance-959345f9887618bc2d54",
-        "reserve_guidance-97131d1aa7c6066922b4",
         "reserve_guidance-a949ff10fdb85dfc532a",
         "reserve_guidance-c24b1419149d343e768f",
+        "reserve_guidance-d1a2876d040c435b9623",
         "reserve_guidance-d29784d34013296ed7e6",
         "reserve_guidance-f92d5630944ec7574b8a",
         "reserve_guidance-fdd8a0c2e344ac424d66"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "linkedDocumentCount": 15,
       "linkedDocuments": {
         "reserve_guidance-12225f1285922a7b3982": {
@@ -1336,24 +1348,6 @@
           },
           "url": "https://www.navyreserve.navy.mil/Portals/35/1000.1G (s).pdf"
         },
-        "reserve_guidance-97131d1aa7c6066922b4": {
-          "contentLength": 165376,
-          "etag": null,
-          "finalURL": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE%205050%20-%202026%20HOLIDAY%20PARTY%20updated%20(COS%20signed).pdf",
-          "fingerprint": "4bfffbf4041366cf937051db7a6e2a87c3375863b9d49cd08c86d4294a0d4468",
-          "lastModified": "Wed, 04 Nov 2026 18:09:47 GMT",
-          "textEvidence": {
-            "characterCount": 1973,
-            "extractionStatus": "ok",
-            "lineCount": 50,
-            "pageCount": 2,
-            "pagesWithText": 2,
-            "snapshotPath": "automation/reserve-intel-evidence/navyreserve-resfor-notices/97131d1aa7c6066922b4/4bfffbf4041366cf937051db7a6e2a87c3375863b9d49cd08c86d4294a0d4468.json",
-            "textSHA256": "9ad57ed36a5bb8cffa85d51769cb28efcd0d2ae7440da54f1980d1137eed4de2",
-            "truncated": false
-          },
-          "url": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE 5050 - 2026 HOLIDAY PARTY updated (COS signed).pdf"
-        },
         "reserve_guidance-c24b1419149d343e768f": {
           "contentLength": 109316,
           "etag": null,
@@ -1371,6 +1365,24 @@
             "truncated": false
           },
           "url": "https://www.navyreserve.navy.mil/Portals/35/1050 FY27 HOLIDAY OBSERVATION GUIDANCE.pdf"
+        },
+        "reserve_guidance-d1a2876d040c435b9623": {
+          "contentLength": 177805,
+          "etag": null,
+          "finalURL": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE%205050%20-%202026%20HOLIDAY%20PARTY%20revised%20(Final).pdf",
+          "fingerprint": "cd32d3c7964b044c184d290c72a8ec1e6f618d20b52de461c2c8ef34fec23f06",
+          "lastModified": "Mon, 07 Dec 2026 16:02:13 GMT",
+          "textEvidence": {
+            "characterCount": 2116,
+            "extractionStatus": "ok",
+            "lineCount": 52,
+            "pageCount": 2,
+            "pagesWithText": 2,
+            "snapshotPath": "automation/reserve-intel-evidence/navyreserve-resfor-notices/d1a2876d040c435b9623/cd32d3c7964b044c184d290c72a8ec1e6f618d20b52de461c2c8ef34fec23f06.json",
+            "textSHA256": "b7625f48779bb83cd738c10bb34239e204f474ec46fa999596cc2c2f05117afd",
+            "truncated": false
+          },
+          "url": "https://www.navyreserve.navy.mil/Portals/35/CNRFCNOTE 5050 - 2026 HOLIDAY PARTY revised (Final).pdf"
         },
         "reserve_guidance-d29784d34013296ed7e6": {
           "contentLength": 562628,
@@ -1482,8 +1494,8 @@
         "reserve_guidance-fc023312036a340afab2",
         "reserve_guidance-ffa0143e45807572f809"
       ],
-      "lastCheckedAt": "2026-12-11T09:10:42Z",
-      "lastError": "HTTP Error 403: Forbidden",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
+      "lastError": null,
       "linkedDocumentCount": 43,
       "linkedDocuments": {
         "reserve_guidance-04f1fc612ab1ec3bb81e": {
@@ -2336,7 +2348,7 @@
         "va_benefits-f44ff5a693921d4e8492",
         "va_benefits-fa8841f21936abd8d784"
       ],
-      "lastCheckedAt": "2026-12-10T14:22:40Z",
+      "lastCheckedAt": "2026-12-12T05:48:53Z",
       "lastError": null,
       "name": "VA Disability Compensation Rates",
       "url": "https://www.va.gov/disability/compensation-rates/"
