@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-16T05:53:46Z**
+Run time: **2026-12-16T17:07:00Z**
 
 ## Source check cadence
 
@@ -9,21 +9,16 @@ Run time: **2026-12-16T05:53:46Z**
 
 ## New potentially relevant items
 
-None detected.
+### NOTICE OF CONVENING FY-28 ACTIVE-DUTY NAVY OFFICER CONTINUATION SELECTION BOARDS AND ANNOUNCEMENT OF CONTINUATION POLICY
 
-## Official sources changed in place
+- Source: **MyNavyHR NAVADMIN**
+- Type: `navadmin`
+- URL: https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/NAV2026/NAV26291.pdf?ver=IDBpdrTVcgPj8ssF96Mouw%3d%3d
+- Reserve signals: CONTINUATION
+- Category hints: Policy, Training & Readiness, Admin, Pay & Benefits
+- Listed date: 12/11/2026
 
-- **MyNavyHR NAVADMIN** — https://www.mynavyhr.navy.mil/References/Messages/NAVADMIN-2026/
-
-These pages changed without exposing a clean new linked item. Review the official source before drafting Intel.
-
-## Source-check errors
-
-- **Navy Reserve RESPERSMAN — RPM Acronyms** — The read operation timed out
-- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — The read operation timed out
-- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — The read operation timed out
-- **Navy Reserve RESFOR Notices — COMNAVRESFOR NOTICE 1001** — The read operation timed out
-- **Navy Reserve RESFOR Notices — CNRFCNOTE 5050 - 2026 HOLIDAY PARTY revised (Final)** — The read operation timed out
+**Human review required. Detection does not mean this item should be published.**
 
 ## Publishing safety
 
