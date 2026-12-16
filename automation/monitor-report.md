@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-16T17:07:00Z**
+Run time: **2026-12-16T23:59:16Z**
 
 ## Source check cadence
 
@@ -9,16 +9,41 @@ Run time: **2026-12-16T17:07:00Z**
 
 ## New potentially relevant items
 
-### NOTICE OF CONVENING FY-28 ACTIVE-DUTY NAVY OFFICER CONTINUATION SELECTION BOARDS AND ANNOUNCEMENT OF CONTINUATION POLICY
+### Operational Toolkit
 
-- Source: **MyNavyHR NAVADMIN**
-- Type: `navadmin`
-- URL: https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/NAV2026/NAV26291.pdf?ver=IDBpdrTVcgPj8ssF96Mouw%3d%3d
-- Reserve signals: CONTINUATION
-- Category hints: Policy, Training & Readiness, Admin, Pay & Benefits
-- Listed date: 12/11/2026
+- Source: **MyNavyHR Reserve Officer Boards**
+- Type: `reserve_board`
+- URL: https://www.mynavyhr.navy.mil/References/Operational-Toolkit/
+- Reserve signals: RESERVE OFFICER, TAR, PROMOTION
+- Category hints: Admin, Policy, Training & Readiness
 
 **Human review required. Detection does not mean this item should be published.**
+
+### Operational Toolkit
+
+- Source: **MyNavyHR Reserve Officer Continuation and Retention**
+- Type: `reserve_board`
+- URL: https://www.mynavyhr.navy.mil/References/Operational-Toolkit/
+- Reserve signals: CONTINUATION, RETENTION, TAR, RESERVE OFFICER
+- Category hints: Policy, Admin, Retirement
+
+**Human review required. Detection does not mean this item should be published.**
+
+### Operational Toolkit
+
+- Source: **MyNavyHR Serving on a Reserve Board**
+- Type: `reserve_board`
+- URL: https://www.mynavyhr.navy.mil/References/Operational-Toolkit/
+- Reserve signals: RESERVE BOARD, SPOT PROMOTION, COMMAND
+- Category hints: Admin, Training & Readiness
+
+**Human review required. Detection does not mean this item should be published.**
+
+## Source-check errors
+
+- **Navy Reserve RESPERSMAN — RPM Acronyms** — HTTP Error 404: Not Found
+- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
+- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
 
 ## Publishing safety
 

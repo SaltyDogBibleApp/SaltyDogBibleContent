@@ -1,6 +1,6 @@
 {
   "initializedAt": "2026-09-14T16:24:31Z",
-  "lastRunAt": "2026-12-16T17:07:00Z",
+  "lastRunAt": "2026-12-16T23:59:16Z",
   "schemaVersion": 1,
   "sources": {
     "bls-cpi": {
@@ -324,7 +324,7 @@
       "fingerprint": "6519fb84b21bbde4505803a664add116ded72f1243e1580f7f784d997bf159da",
       "itemCount": 0,
       "itemIDs": [],
-      "lastCheckedAt": "2026-12-16T05:53:46Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "name": "GovInfo Congressional Bills",
       "url": "https://www.govinfo.gov/app/collection/BILLS"
@@ -624,14 +624,14 @@
         "NAVADMIN-291/26",
         "NAVADMIN-293/26"
       ],
-      "lastCheckedAt": "2026-12-16T17:07:00Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "name": "MyNavyHR NAVADMIN",
       "url": "https://www.mynavyhr.navy.mil/References/Messages/NAVADMIN-2026/"
     },
     "mynavyhr-reserve-officer-boards": {
-      "fingerprint": "19ae8e0cb5f05ed122ac093e755a7210cdaf00c9e1c9386ebf96e10a9faa532b",
-      "itemCount": 165,
+      "fingerprint": "68bb5642d5263333d5286b0c400a9fc7f4952e73329e1217ef6b8689deb961d0",
+      "itemCount": 166,
       "itemIDs": [
         "reserve_board-002f7669ddfdd487e401",
         "reserve_board-00472f1cce57aacec2a7",
@@ -660,6 +660,7 @@
         "reserve_board-2989b1cf8e6efb1e66f6",
         "reserve_board-2b40e24c98f962f8cf7d",
         "reserve_board-2b6138aaa117caf55950",
+        "reserve_board-2d6e63232da47df62bf7",
         "reserve_board-2e9962b866d402d26436",
         "reserve_board-2f02b16233f0f59f2cd9",
         "reserve_board-30a3a296a48705b253b0",
@@ -799,14 +800,14 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-16T17:07:00Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Boards",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/Reserve-Officer/"
     },
     "mynavyhr-reserve-officer-continuation": {
-      "fingerprint": "341f3f1da916257e9915139b55db396f2c90e788126804c90a8979ed5c7de071",
-      "itemCount": 169,
+      "fingerprint": "34deabeb8956ca7ff36995c9bdb824a16e909fb19cc655274faa2523b2c2b892",
+      "itemCount": 170,
       "itemIDs": [
         "reserve_board-002f7669ddfdd487e401",
         "reserve_board-00472f1cce57aacec2a7",
@@ -835,6 +836,7 @@
         "reserve_board-2b4c98c45b48c83ec349",
         "reserve_board-2b6138aaa117caf55950",
         "reserve_board-2cf49a1fa948950ab7f0",
+        "reserve_board-2d6e63232da47df62bf7",
         "reserve_board-2e9962b866d402d26436",
         "reserve_board-317f24e3ecae15c025e9",
         "reserve_board-3243b5e9207d5e8477c6",
@@ -978,14 +980,14 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-16T17:07:00Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Continuation and Retention",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Reserve-Personnel-Mgmt/Officers/Continuation-Retention/"
     },
     "mynavyhr-serving-reserve-board": {
-      "fingerprint": "42a08c9f6d625df1e742a3911618fba7afbeaeccd5a0ae9c21ded0332f2a9ca6",
-      "itemCount": 151,
+      "fingerprint": "5e264f9d57d59b5158a605b82c9477bc84e513d10926bfac905d2c7c2cb69ec8",
+      "itemCount": 152,
       "itemIDs": [
         "reserve_board-002f7669ddfdd487e401",
         "reserve_board-00472f1cce57aacec2a7",
@@ -1010,6 +1012,7 @@
         "reserve_board-283bba401fc663409339",
         "reserve_board-2b40e24c98f962f8cf7d",
         "reserve_board-2b6138aaa117caf55950",
+        "reserve_board-2d6e63232da47df62bf7",
         "reserve_board-2e9962b866d402d26436",
         "reserve_board-317f24e3ecae15c025e9",
         "reserve_board-3243b5e9207d5e8477c6",
@@ -1139,7 +1142,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-16T05:53:46Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "name": "MyNavyHR Serving on a Reserve Board",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/General-Board-Info/Serving-Reserve-Board/"
@@ -1165,7 +1168,7 @@
         "reserve_guidance-f92d5630944ec7574b8a",
         "reserve_guidance-fdd8a0c2e344ac424d66"
       ],
-      "lastCheckedAt": "2026-12-16T05:53:46Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "linkedDocumentCount": 15,
       "linkedDocuments": {
@@ -1495,7 +1498,7 @@
         "reserve_guidance-fc023312036a340afab2",
         "reserve_guidance-ffa0143e45807572f809"
       ],
-      "lastCheckedAt": "2026-12-16T05:53:46Z",
+      "lastCheckedAt": "2026-12-16T23:59:16Z",
       "lastError": null,
       "linkedDocumentCount": 43,
       "linkedDocuments": {
