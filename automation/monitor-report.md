@@ -1,11 +1,11 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-15T10:00:08Z**
+Run time: **2026-12-16T05:53:46Z**
 
 ## Source check cadence
 
-- Checked this run: 11
-- Skipped until configured interval: 0
+- Checked this run: 7
+- Skipped until configured interval: 4
 
 ## New potentially relevant items
 
@@ -20,8 +20,10 @@ These pages changed without exposing a clean new linked item. Review the officia
 ## Source-check errors
 
 - **Navy Reserve RESPERSMAN — RPM Acronyms** — The read operation timed out
-- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
+- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — The read operation timed out
+- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — The read operation timed out
+- **Navy Reserve RESFOR Notices — COMNAVRESFOR NOTICE 1001** — The read operation timed out
+- **Navy Reserve RESFOR Notices — CNRFCNOTE 5050 - 2026 HOLIDAY PARTY revised (Final)** — The read operation timed out
 
 ## Publishing safety
 
