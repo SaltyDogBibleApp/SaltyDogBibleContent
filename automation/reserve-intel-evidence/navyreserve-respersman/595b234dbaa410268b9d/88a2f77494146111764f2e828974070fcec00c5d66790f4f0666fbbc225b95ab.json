@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "reserve_guidance",
+  "sourceURL": "https://www.navyreserve.navy.mil/Portals/35/RESPERSMAN 1160-010  CH-12 9DEC2026.pdf",
+  "finalURL": "https://www.navyreserve.navy.mil/Portals/35/RESPERSMAN%201160-010%20%20CH-12%209DEC2026.pdf",
+  "title": "RESPERSMAN 1160-010",
+  "fingerprint": "88a2f77494146111764f2e828974070fcec00c5d66790f4f0666fbbc225b95ab",
+  "capturedAt": "2026-12-18T05:12:29Z",
+  "extractionStatus": "ok",
+  "extractionMethod": "pypdf",
+  "pageCount": 3,
+  "pagesWithText": 3,
+  "characterCount": 4428,
+  "lineCount": 85,
+  "textSHA256": "c601d0b7bb084a424c78864db15729cff983fe1f1c032b82a66282b180b76ea0",
+  "truncated": false,
+  "pageLineRanges": [
+    {
+      "page": 1,
+      "startLine": 1,
+      "endLine": 32
+    },
+    {
+      "page": 2,
+      "startLine": 33,
+      "endLine": 62
+    },
+    {
+      "page": 3,
+      "startLine": 63,
+      "endLine": 85
+    }
+  ],
+  "warnings": [],
+  "normalizedText": "RESPERSMAN 1160-010\n1160-010\nCh-12, 9 Dec 2026\nPage 1 of 3\nREENLISTMENTS AND EXTENSIONS FOR SAILORS IN A DRILLING ST A TUS\nResponsible COMNA VRESFORCOM\nOffice (N15)\nReferences (a) MILPERSMAN 1160-030\n(b) MILPERSMAN 1160-135\n(c) RESPERSMAN 1100-020\n( d) RESPERSMAN 1100-010\n(e) BUPERSINST 1001.39F\n(f) RESPERSMAN 1001-010\n(g) RESPERSMAN 1160-040\nPhone: COJ\\!Th.1 (948) 223-6145\n1. Purpose. This article along with references (a) through (g) provides policy and guidance for\nreenlistments and extensions for Enlisted drilling Reservists assigned to the Selected Reserve\n(SELRES) and Voluntary Training Units.\n2. Eligjbility Requirements\na. Sailors requesting a reenlistment or extension must meet the basic eligibility\nrequirements outlined in reference (a) and paragraphs 2a(l) through 2a(2):\n(1) Must currently be under a Navy Reserve contract.\n(2) Sailors at or beyond High Year Tenure (HYT) per reference (b ), must have an\napproved waiver to reenlist or extend their current contract.\nb. Sailors who meet all eligibility requirements are authorized to reenlist at any\ntime per reference (a).\n3. Obligations\na. Sailors may reenlist for periods as outlined in reference ( a), but cannot reenlist to\nhave a new End of Obligated Service (EOS) beyond their paygrade's HYT date.\nb. Sailors currently under contract who are in receipt of an enlistment or reenlistment\nbonus must complete bonus obligation requirements in order to reenlist for an additional\nbonus, if applicable.\n1160-010\nCh-12, 9 Dec 2026\nPage 2 of3\n4. Reenlistment and Extension Requests. Sailors will route their request to their Navy\nReserve A<..iivity (NRA) via their assigned unit commanding officer (CO) 30 days prior to\ntheir EOS to allow for adjudication. The process and required documentation are listed in\nparagraphs 4a(l) through 4a(4):\na. Reenlistment and extension packages will be routed though unit leadership to the\nNRA and will include the documents listed in paragraphs 4a(l) through 4a(4):\n(1) NAVRES 1160/1 Drilling Reservists Reenlistment and Extension Worksheet\n(2) Copy of1ast evaluation\n(3) Copy oflast 3 years of physical fitness assessment data\n(4) Additional documents as required by NRA or unit.\nb. Per reference (b ), Sailors requesting to reenlist beyond HYT must submit a\nwaiver. Waiver requests will be routed to the NRA via the unit CO 12 months prior to\ntheir established HYT date.\n5. Incentives. Eligibility criteria for a SELRES selective reenlistment bonus and guidance\non completing the application for a bonus may be found on the Commander, Navy Reserve\nForces Command (COMNA VRESFORCOM) N112 SharePoint site.\n6. Mobilization Assignments. Sailors are authorized to reenlist or extend prior to\nmobilization, not to exceed the HYT date for their current pay grade. Reenlistments or\nextensions exceeding the Sailor's HYT date require an approved waiver prior to the\nexecution of a reenlistment or extension, per reference (b ).\n7. Program Management. Roles and responsibilities for all echelons involved in the\nreenlistment process are listed in paragraphs 7a(l) through 7(a)2, and 7b(l) through\n7b(3):\na. COMNAVRESFORCOM (Nl) will\n(1) Monitor Sailors in receipt of a bonus per reference (c).\n(2) Provide guidance to echelon 4 commanders for all cases not covered under this\ninstruction or its references.\nb. Echelon 4 Commanders will\n1160-010\nCh-12, 9 Dec 2026\nPage 3 of3\n(1) Maintain a regional tracker for all Reserve Sailors within their EOS and HYT.\n(2) Track timeliness of bonus submission for Sailors in their region.\n(3) Ensure NRA manpower clerks and Command Career Counselors (CCC)\nhave received appropriate training on how reenlistments and extensions are processed.\nc. NRA COs will\n(1) Ensure all reenlistment requests arc processed in a timely manner.\n(2) Provide support to units and Sailors v,rith resources to complete required\nreenlistment or extension request.\n(3) Maintain a monthly tracker for all personnel who are within 12 months of their\nEOS andHYT.\n( 4) If applicable, submit bonus requests per references ( c) and ( d).\nd. Unit COs will\n(1) Process requests within one drill weekend of receipt.\n(2) Forward requests, regardless of recommendation, to the NRA with the required\ndocumentation.\ne. Sailors will\n(1) Inform their chain of command of reenlistment or extension intentions.\n(2) Work with unit career counselors or CCC to complete required documentation\nwith adequate time to adjudicate request."
+}

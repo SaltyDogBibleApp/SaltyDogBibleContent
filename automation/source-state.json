@@ -1,6 +1,6 @@
 {
   "initializedAt": "2026-09-14T16:24:31Z",
-  "lastRunAt": "2026-12-17T21:59:22Z",
+  "lastRunAt": "2026-12-18T05:12:29Z",
   "schemaVersion": 1,
   "sources": {
     "bls-cpi": {
@@ -324,14 +324,14 @@
       "fingerprint": "6519fb84b21bbde4505803a664add116ded72f1243e1580f7f784d997bf159da",
       "itemCount": 0,
       "itemIDs": [],
-      "lastCheckedAt": "2026-12-17T12:54:43Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "name": "GovInfo Congressional Bills",
       "url": "https://www.govinfo.gov/app/collection/BILLS"
     },
     "mynavyhr-navadmin": {
-      "fingerprint": "659d45d8313a7a87a8d489a5a8908dfa3e64c70cc1f1943b093b2d7186b9bfcc",
-      "itemCount": 290,
+      "fingerprint": "cf844692c657dbe9ac3801456efe6257ad59feb685838f39aa348ad47f148e1e",
+      "itemCount": 291,
       "itemIDs": [
         "NAVADMIN-002/26",
         "NAVADMIN-003/26",
@@ -622,9 +622,10 @@
         "NAVADMIN-289/26",
         "NAVADMIN-290/26",
         "NAVADMIN-291/26",
-        "NAVADMIN-293/26"
+        "NAVADMIN-293/26",
+        "NAVADMIN-294/26"
       ],
-      "lastCheckedAt": "2026-12-17T21:59:22Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "name": "MyNavyHR NAVADMIN",
       "url": "https://www.mynavyhr.navy.mil/References/Messages/NAVADMIN-2026/"
@@ -800,7 +801,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-17T21:59:22Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Boards",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/Reserve-Officer/"
@@ -980,7 +981,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-17T21:59:22Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Continuation and Retention",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Reserve-Personnel-Mgmt/Officers/Continuation-Retention/"
@@ -1142,7 +1143,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-17T12:54:43Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "name": "MyNavyHR Serving on a Reserve Board",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/General-Board-Info/Serving-Reserve-Board/"
@@ -1168,7 +1169,7 @@
         "reserve_guidance-f92d5630944ec7574b8a",
         "reserve_guidance-fdd8a0c2e344ac424d66"
       ],
-      "lastCheckedAt": "2026-12-17T12:54:43Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "linkedDocumentCount": 15,
       "linkedDocuments": {
@@ -1447,7 +1448,7 @@
       "url": "https://www.navyreserve.navy.mil/Resources/Official-RESFOR-Guidance/Notices/"
     },
     "navyreserve-respersman": {
-      "fingerprint": "f8253e9b949591ac5af135fdfd8a6e1f1a5e1dbfe9326c5371a8386ea9635472",
+      "fingerprint": "ff01b9b534bcecfc507b9b9ac0cf19d949e3abe04db5d7ebb26be5388646c050",
       "itemCount": 47,
       "itemIDs": [
         "reserve_guidance-04f1fc612ab1ec3bb81e",
@@ -1464,6 +1465,7 @@
         "reserve_guidance-4bedaed25b24bc1d2e4e",
         "reserve_guidance-4f0d93824e5351441065",
         "reserve_guidance-53603fecda7091c919cc",
+        "reserve_guidance-595b234dbaa410268b9d",
         "reserve_guidance-614abeb91040f1704375",
         "reserve_guidance-73e8f3f035c33203ab7e",
         "reserve_guidance-74f0e3d0787d95d5f4e5",
@@ -1490,7 +1492,6 @@
         "reserve_guidance-e208b32f108dd87b188b",
         "reserve_guidance-e294a093db17210c45d9",
         "reserve_guidance-e2cd238ab353d9fd0f03",
-        "reserve_guidance-ed20ed4c35aa5ada290f",
         "reserve_guidance-f04206fb6ef20dc6d713",
         "reserve_guidance-f52eceb641f77d93bc3a",
         "reserve_guidance-f638bdcb56094d5740dd",
@@ -1498,7 +1499,7 @@
         "reserve_guidance-fc023312036a340afab2",
         "reserve_guidance-ffa0143e45807572f809"
       ],
-      "lastCheckedAt": "2026-12-17T12:54:43Z",
+      "lastCheckedAt": "2026-12-18T05:12:29Z",
       "lastError": null,
       "linkedDocumentCount": 43,
       "linkedDocuments": {
@@ -1735,6 +1736,24 @@
             "truncated": false
           },
           "url": "https://www.navyreserve.navy.mil/Portals/35/RESPERMAN 1300-090.pdf"
+        },
+        "reserve_guidance-595b234dbaa410268b9d": {
+          "contentLength": 43786,
+          "etag": null,
+          "finalURL": "https://www.navyreserve.navy.mil/Portals/35/RESPERSMAN%201160-010%20%20CH-12%209DEC2026.pdf",
+          "fingerprint": "88a2f77494146111764f2e828974070fcec00c5d66790f4f0666fbbc225b95ab",
+          "lastModified": "Thu, 17 Dec 2026 20:22:43 GMT",
+          "textEvidence": {
+            "characterCount": 4428,
+            "extractionStatus": "ok",
+            "lineCount": 85,
+            "pageCount": 3,
+            "pagesWithText": 3,
+            "snapshotPath": "automation/reserve-intel-evidence/navyreserve-respersman/595b234dbaa410268b9d/88a2f77494146111764f2e828974070fcec00c5d66790f4f0666fbbc225b95ab.json",
+            "textSHA256": "c601d0b7bb084a424c78864db15729cff983fe1f1c032b82a66282b180b76ea0",
+            "truncated": false
+          },
+          "url": "https://www.navyreserve.navy.mil/Portals/35/RESPERSMAN 1160-010  CH-12 9DEC2026.pdf"
         },
         "reserve_guidance-614abeb91040f1704375": {
           "contentLength": 1413778,
@@ -2149,24 +2168,6 @@
             "truncated": false
           },
           "url": "https://www.navyreserve.navy.mil/Portals/35/RESPERSMAN 1000-010 (CH-14) 14 JUN 2022.pdf"
-        },
-        "reserve_guidance-ed20ed4c35aa5ada290f": {
-          "contentLength": 24608,
-          "etag": null,
-          "finalURL": "https://www.navyreserve.navy.mil/Portals/35/1160-010.pdf",
-          "fingerprint": "56e859f8235ae2133580ea38ee84bbc1d12e4afdc5d5f69303f6e0ef4bbf556d",
-          "lastModified": "Tue, 16 Apr 2024 12:29:52 GMT",
-          "textEvidence": {
-            "characterCount": 4248,
-            "extractionStatus": "ok",
-            "lineCount": 89,
-            "pageCount": 3,
-            "pagesWithText": 3,
-            "snapshotPath": "automation/reserve-intel-evidence/navyreserve-respersman/ed20ed4c35aa5ada290f/56e859f8235ae2133580ea38ee84bbc1d12e4afdc5d5f69303f6e0ef4bbf556d.json",
-            "textSHA256": "1e4ff02a18f0cde0bd5898debc2d37ebd88709242943e5b4bed3a8b8e07a515c",
-            "truncated": false
-          },
-          "url": "https://www.navyreserve.navy.mil/Portals/35/1160-010.pdf"
         },
         "reserve_guidance-f04206fb6ef20dc6d713": {
           "contentLength": 1039440,
