@@ -1,21 +1,15 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-19T11:56:16Z**
+Run time: **2026-12-19T16:57:57Z**
 
 ## Source check cadence
 
-- Checked this run: 7
-- Skipped until configured interval: 4
+- Checked this run: 0
+- Skipped until configured interval: 11
 
 ## New potentially relevant items
 
 None detected.
-
-## Source-check errors
-
-- **Navy Reserve RESPERSMAN — RPM Acronyms** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
 
 ## Publishing safety
 
