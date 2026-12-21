@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-21T05:27:51Z**
+Run time: **2026-12-21T15:00:55Z**
 
 ## Source check cadence
 
@@ -11,11 +11,11 @@ Run time: **2026-12-21T05:27:51Z**
 
 None detected.
 
-## Source-check errors
+## Official sources changed in place
 
-- **Navy Reserve RESPERSMAN — RPM Acronyms** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
+- **DoD Military Compensation** — https://militarypay.defense.gov/
+
+These pages changed without exposing a clean new linked item. Review the official source before drafting Intel.
 
 ## Publishing safety
 
