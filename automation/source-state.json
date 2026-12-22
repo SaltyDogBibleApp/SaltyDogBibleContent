@@ -1,6 +1,6 @@
 {
   "initializedAt": "2026-09-14T16:24:31Z",
-  "lastRunAt": "2026-12-22T13:54:04Z",
+  "lastRunAt": "2026-12-22T22:59:15Z",
   "schemaVersion": 1,
   "sources": {
     "bls-cpi": {
@@ -164,7 +164,7 @@
         "economic_release-fa52bfe73d7a06ceef05",
         "economic_release-fd6f71ca42d8c31add16"
       ],
-      "lastCheckedAt": "2026-12-21T15:00:55Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "BLS Consumer Price Index",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
@@ -266,14 +266,14 @@
         "pay_tables-ec1641ecbe0d85fe9198",
         "pay_tables-eec66a027cfaac28d71a"
       ],
-      "lastCheckedAt": "2026-12-21T15:00:55Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "DFAS Military Pay Tables",
       "url": "https://www.dfas.mil/militarymembers/payentitlements/Pay-Tables/"
     },
     "dod-military-compensation": {
-      "fingerprint": "45cb0e983dcc53bc439dfc53efd5bb56f144137aa40ee7d12722a54dbd91dc6c",
-      "itemCount": 39,
+      "fingerprint": "98502405aa7463abeed5103cfc1a6c7226b2a6e47ed03e6ba5895677e73d7400",
+      "itemCount": 40,
       "itemIDs": [
         "dod_compensation-09027dccbc780b3df85a",
         "dod_compensation-1416f075a77879910fe3",
@@ -288,6 +288,7 @@
         "dod_compensation-36f9f86bd7e2d03c254f",
         "dod_compensation-3b2716ceb6f74f8dd1d6",
         "dod_compensation-3d636a1d8592604873a6",
+        "dod_compensation-3f74bcf6592efc406ff0",
         "dod_compensation-4d84d51375136e878d62",
         "dod_compensation-4f507cde83edd77ae260",
         "dod_compensation-5793408dfb4f4f98f9dc",
@@ -315,7 +316,7 @@
         "dod_compensation-efc91960ce9a8f182f46",
         "dod_compensation-fa09eb700e492447f41f"
       ],
-      "lastCheckedAt": "2026-12-21T15:00:55Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "DoD Military Compensation",
       "url": "https://militarypay.defense.gov/"
@@ -330,8 +331,8 @@
       "url": "https://www.govinfo.gov/app/collection/BILLS"
     },
     "mynavyhr-navadmin": {
-      "fingerprint": "3c4f3dfe4c2c590f36e51fd9ba158b66609d9e73b64b0e76f18bae5c30cbaafb",
-      "itemCount": 297,
+      "fingerprint": "42e7cc0233ee77651111cac8edd55aa3a76f86d55f62479d4791892e384ce94e",
+      "itemCount": 298,
       "itemIDs": [
         "NAVADMIN-002/26",
         "NAVADMIN-003/26",
@@ -622,6 +623,7 @@
         "NAVADMIN-289/26",
         "NAVADMIN-290/26",
         "NAVADMIN-291/26",
+        "NAVADMIN-292/26",
         "NAVADMIN-293/26",
         "NAVADMIN-294/26",
         "NAVADMIN-295/26",
@@ -631,19 +633,18 @@
         "NAVADMIN-299/26",
         "NAVADMIN-300/26"
       ],
-      "lastCheckedAt": "2026-12-22T13:54:04Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "MyNavyHR NAVADMIN",
       "url": "https://www.mynavyhr.navy.mil/References/Messages/NAVADMIN-2026/"
     },
     "mynavyhr-reserve-officer-boards": {
-      "fingerprint": "34a942a0a2f48edc9e668e8cd83c399a27f7662df437dc3ba8b515d8ee034190",
+      "fingerprint": "9b7417478f3bb00c34e3757e6e3294c2e6925fea720e42160a20773ec0935b3f",
       "itemCount": 167,
       "itemIDs": [
         "reserve_board-002f7669ddfdd487e401",
         "reserve_board-00472f1cce57aacec2a7",
         "reserve_board-00f3c8366802b881bb7d",
-        "reserve_board-01661e95e09ec625e056",
         "reserve_board-048cf17a36be93675696",
         "reserve_board-09079a3d8926bc1be4ca",
         "reserve_board-0c9fe924312e48de4b5b",
@@ -714,6 +715,7 @@
         "reserve_board-6a5ebc97dd8efebac586",
         "reserve_board-6b150fe694561f90a9cc",
         "reserve_board-6c178994426b9d50c067",
+        "reserve_board-6f73649bac391bec10b6",
         "reserve_board-71f87b0dcd7ecbb08697",
         "reserve_board-746449249644a3956ca2",
         "reserve_board-767c53cda153b331c73b",
@@ -808,7 +810,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-22T13:54:04Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Boards",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Boards/Reserve-Officer/"
@@ -988,7 +990,7 @@
         "reserve_board-ffd7a5f9027cd4eee312",
         "reserve_board-ffede1273d22a2784a31"
       ],
-      "lastCheckedAt": "2026-12-22T13:54:04Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "MyNavyHR Reserve Officer Continuation and Retention",
       "url": "https://www.mynavyhr.navy.mil/Career-Management/Reserve-Personnel-Mgmt/Officers/Continuation-Retention/"
@@ -2360,7 +2362,7 @@
         "va_benefits-f44ff5a693921d4e8492",
         "va_benefits-fa8841f21936abd8d784"
       ],
-      "lastCheckedAt": "2026-12-21T15:00:55Z",
+      "lastCheckedAt": "2026-12-22T22:59:15Z",
       "lastError": null,
       "name": "VA Disability Compensation Rates",
       "url": "https://www.va.gov/disability/compensation-rates/"
