@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-22T22:59:15Z**
+Run time: **2026-12-23T05:53:31Z**
 
 ## Source check cadence
 
@@ -9,25 +9,13 @@ Run time: **2026-12-22T22:59:15Z**
 
 ## New potentially relevant items
 
-### FY-28 Competency/Skills Information
+None detected.
 
-- Source: **MyNavyHR Reserve Officer Boards**
-- Type: `reserve_board`
-- URL: https://www.mynavyhr.navy.mil/Portals/55/Boards/Active Duty Officer/documents/FY28_AD_Promotion_Board_Materials/FY28_Competency_Skills.pdf?ver=OLqeovKbAX0z2DSeO2wVcQ%3d%3d
-- Reserve signals: RESERVE OFFICER, TAR, PROMOTION
-- Category hints: Admin, Policy, Training & Readiness
+## Source-check errors
 
-**Human review required. Detection does not mean this item should be published.**
-
-### MC&FR Financial Readiness
-
-- Source: **DoD Military Compensation**
-- Type: `dod_compensation`
-- URL: https://militarypay.defense.gov/MC-FR/FINRED/
-- Reserve signals: BASIC PAY, SPECIAL AND INCENTIVE PAY, ALLOWANCES
-- Category hints: Pay & Benefits, Retirement, Policy
-
-**Human review required. Detection does not mean this item should be published.**
+- **Navy Reserve RESPERSMAN — RPM Acronyms** — HTTP Error 404: Not Found
+- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
+- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
 
 ## Publishing safety
 
