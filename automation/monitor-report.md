@@ -1,6 +1,6 @@
 # Reserve Intel Monitor Report
 
-Run time: **2026-12-28T16:35:45Z**
+Run time: **2026-12-29T01:48:37Z**
 
 ## Source check cadence
 
@@ -9,13 +9,15 @@ Run time: **2026-12-28T16:35:45Z**
 
 ## New potentially relevant items
 
-None detected.
+### NAVADMIN 302/26
 
-## Source-check errors
+- Source: **MyNavyHR Reserve Officer Boards**
+- Type: `reserve_board`
+- URL: https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/NAV2026/NAV26302.pdf?ver=tToR6DcI9qBMuadmcHmIZg%3d%3d
+- Reserve signals: RESERVE OFFICER, TAR, PROMOTION
+- Category hints: Admin, Policy, Training & Readiness
 
-- **Navy Reserve RESPERSMAN — RPM Acronyms** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERMAN Authorization Letter** — HTTP Error 404: Not Found
-- **Navy Reserve RESPERSMAN — RESPERSMAN Table of Contents** — HTTP Error 404: Not Found
+**Human review required. Detection does not mean this item should be published.**
 
 ## Publishing safety
 
